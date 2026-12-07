@@ -1,0 +1,59 @@
+{
+  "status": "compatibility verification passed",
+  "tensorflow": "2.15.1",
+  "keras": "2.15.0",
+  "source_artifact_sha256": {
+    "best_model_best_gov.keras": "c39f1e9dfce5ecb07bef4f036cfdc8c054685e7e772d3dd6d0dd95a7f4d57552",
+    "tokenizer.pkl": "56e0da362d517f08b2a44ddf355febffe47241f42d6d416cdfbb6e2bd8893edc",
+    "label_encoder.pkl": "f0ddb8b3fa7599e5a4f52bfdf65311ad6be74a42fee945ac237d5196d6c4e410"
+  },
+  "converted_model": "best_model_best_gov_tf215.keras",
+  "converted_model_sha256": "90c0c684aa219141763fd56cadece4d44e07c1bacdfa6c81d5752dc67b8e6067",
+  "learned_tensors_sha256": "c0e90ee1314430527ec92dbf26c3221d7469624ecfcfbcc4ed721c4f575fcddd",
+  "learned_tensors_identical": true,
+  "reconstructed_probe_maximum_difference": 1.7881393432617188e-07,
+  "baseline_comparison": "passed",
+  "classes": [
+    "ENV",
+    "GOV",
+    "NONE"
+  ],
+  "probes": [
+    {
+      "text": "Install solar panels and improve energy efficiency.",
+      "section": "work_activities"
+    },
+    {
+      "text": "Ensure compliance with company procedures and regulations.",
+      "section": "performance_criteria"
+    },
+    {
+      "text": "Prepare routine administrative records for the department.",
+      "section": "description"
+    }
+  ],
+  "probabilities": [
+    [
+      0.7508981823921204,
+      0.0013222942361608148,
+      0.24777956306934357
+    ],
+    [
+      0.03336596116423607,
+      0.30630967020988464,
+      0.6603243947029114
+    ],
+    [
+      0.07381764054298401,
+      0.05277087166905403,
+      0.8734113574028015
+    ]
+  ],
+  "predicted_labels": [
+    "ENV",
+    "NONE",
+    "NONE"
+  ],
+  "maximum_probe_difference": 1.7881393432617188e-07,
+  "scope": "All learned tensors checked; three raw inference probes compared. No PDF or accuracy evaluation."
+}

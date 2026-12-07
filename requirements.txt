@@ -1,0 +1,14 @@
+# Inference environment: Windows x64, Python 3.10, converted TF 2.15 checkpoint.
+# Owner verified clean pip check, identical learned tensors and three probes.
+# Full PDF flows/fresh-copy installation still need verification.
+# Use .venv-github; do not install into the existing fyp_green environment.
+# The original TF 2.13 .keras archive needs the explicit migration bridge.
+tensorflow==2.15.1
+keras==2.15.0
+numpy==1.26.4
+pandas==2.3.3
+streamlit==1.56.0
+pdfplumber==0.11.9
+nltk==3.9.4
+matplotlib==3.10.8
+scikit-learn==1.7.2

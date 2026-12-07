@@ -1,0 +1,41 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Editor and operating-system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Archived development files
+/archive/
+
+# Exclude datasets and generated outputs initially.
+# Selected shareable examples and charts will be added later.
+/data/
+/outputs/
+
+# Keep only the artifacts required for inference.
+/models/*
+!/models/best_model_best_gov.keras
+!/models/tokenizer.pkl
+!/models/label_encoder.pkl
+
+# Downloaded embeddings
+glove*.txt
+glove*.zip
+.venv-github/
+
+# Verified TensorFlow 2.15 inference copy
+!/models/best_model_best_gov_tf215.keras

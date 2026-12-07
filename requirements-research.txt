@@ -1,0 +1,6 @@
+# Optional research tools; the app only needs requirements.txt.
+-r requirements.txt
+seaborn==0.13.2
+openpyxl==3.1.5
+pytesseract==0.3.13
+# OCR also needs the external Tesseract executable configured in the extractor.

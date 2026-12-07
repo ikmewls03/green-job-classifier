@@ -1,0 +1,13 @@
+# Consistent source-text line endings; do not transform model/image bytes.
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.ps1 text eol=crlf
+*.keras binary
+*.pkl binary
+*.png binary
+*.webp binary
+*.pdf binary
