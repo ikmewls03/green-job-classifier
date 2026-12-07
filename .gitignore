@@ -39,3 +39,7 @@ glove*.zip
 
 # Verified TensorFlow 2.15 inference copy
 !/models/best_model_best_gov_tf215.keras
+
+/docs/GITHUB_NEXT_STEPS.md
+/docs/MIGRATION_UPDATE.md
+/docs/PREPARATION_RECEIPT.md
